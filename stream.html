@@ -2,13 +2,13 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="2;url=https://w.tv/s0nikplay">
+    <meta http-equiv="refresh" content="0;url=https://w.tv/s0nikplay">
     <title>ПЕРЕХОД НА СТРИМ...</title>
     <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
     <style>
         body {
-            background: #000;
-            color: #fff;
+            background: #fff;
+            color: #000;
             font-family: 'Dela Gothic One', cursive;
             display: flex;
             align-items: center;
@@ -16,19 +16,23 @@
             height: 100vh;
             margin: 0;
             text-transform: uppercase;
-            text-align: center;
         }
-        .loading {
-            font-size: 3rem;
-            border: 10px solid #ff0000;
-            padding: 40px;
+        .box {
+            border: 15px solid #ff0000;
+            padding: 60px;
+            text-align: center;
         }
     </style>
 </head>
 <body>
-    <div class="loading">
-        ПЕРЕХОДИМ НА СТРИМ...<br>
-        <span style="font-size: 1rem; color: #ff0000;">W.TV/S0NIKPLAY</span>
+
+    <div class="box">
+        ЗАГРУЗКА СТРИМА...
     </div>
+
+    <script>
+        window.location.replace("https://w.tv/s0nikplay");
+    </script>
+
 </body>
 </html>
