@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$ONIK PLAY | OFFICIAL SITE</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Dela Gothic One', cursive;
+            background-color: #fff;
+            color: #000;
+            text-transform: uppercase;
+        }
+
+        /* КНОПКА СТРИМЫ В УГЛУ */
+        .streams-badge {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #ff0000;
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            border: 5px solid #000;
+            border-radius: 50px;
+            z-index: 1000;
+            transition: 0.3s;
+        }
+        .streams-badge:hover {
+            transform: scale(1.1) rotate(5deg);
+            background: #000;
+        }
+
+        /* ГЛАВНЫЙ ЭКРАН */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 15px solid #000;
+            padding: 20px;
+        }
+        .hero img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 10px solid #ff0000;
+            margin-bottom: 30px;
+            object-fit: cover;
+        }
+        .hero h1 { font-size: 5rem; margin: 0; line-height: 0.9; }
+        .red { color: #ff0000; }
+        .hero p { font-size: 1.5rem; margin-top: 20px; letter-spacing: 1px; }
+
+        /* ИНФО КАРТОЧКИ */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .info-card {
+            border: 10px solid #000;
+            padding: 40px;
+            background: #fff;
+        }
+        .info-card h2 { font-size: 2.2rem; color: #ff0000; margin-top: 0; margin-bottom: 20px; }
+        .info-card p { font-size: 1.2rem; line-height: 1.4; margin: 0; }
+
+        /* СОЦСЕТИ */
+        .socials {
+            background: #000;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .social-link {
+            display: inline-block;
+            color: #fff;
+            text-decoration: none;
+            font-size: 2rem;
+            margin: 15px;
+            border: 5px solid #fff;
+            padding: 20px 40px;
+            transition: 0.2s;
+        }
+        .social-link:hover {
+            background: #ff0000;
+            border-color: #ff0000;
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3rem; }
+            .hero img { width: 180px; height: 180px; }
+            .social-link { font-size: 1.2rem; width: 80%; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://sp.sonikplay.v6.rocks/stream" class="streams-badge">СТРИМЫ 🔥</a>
+
+    <div class="hero">
+        <img src="photo_2026-02-09_22-08-24.jpg" alt="$onik Play">
+        <h1>$ONIK <span class="red">PLAY</span></h1>
+        <p>Музыкант • Стример • Ютубер • Блогер</p>
+    </div>
+
+    <div class="info-grid">
+        <div class="info-card">
+            <h2>МУЗЫКА</h2>
+            <p>Создаю звук, который качает. Мои треки доступны на всех площадках через Middle Music.</p>
+        </div>
+        <div class="info-card">
+            <h2>КОНТЕНТ</h2>
+            <p>Шортсы, видео, блоги. Делаю контент для тех, кто ценит качество и живую подачу.</p>
+        </div>
+        <div class="info-card">
+            <h2>ЭФИРЫ</h2>
+            <p>Регулярные стримы. Общение с чатом, экшен и музыка в прямом эфире.</p>
+        </div>
+    </div>
+
+    <div class="socials">
+        <a href="https://youtube.com/@sonikplay" class="social-link">YOUTUBE</a>
+        <a href="https://t.me/zamenasonikplay" class="social-link">TELEGRAM</a>
+        <a href="https://tiktok.com/" class="social-link">TIKTOK</a>
+    </div>
+
+</body>
+</html>
